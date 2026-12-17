@@ -37,7 +37,10 @@ nav a:focus-visible{outline-color:white}
 <body>
 <header>
 <div class="brand">
-<div class="mark">AIA</div>
+<div class="mark">
+    <img src="Cropped AIA DOha Logo.png"
+         alt="Arab International Academy Logo">
+</div>
 <div><h1>Arab International Academy – <em>Doha</em></h1>
 <small>DIGITAL LEARNING HUB</small></div>
 </div>
