@@ -24,76 +24,176 @@ h2{margin:0 0 16px;font-size:1.35rem}
 .cards a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;background:white;border:1px solid #dce5ef;border-radius:16px;width:min(210px,100%);padding:20px 8px;text-decoration:none;box-shadow:0 4px 12px #17365208}
 .cards a:hover{border-color:#285689}
 .cards span,.cards img{height:58px;width:100px;object-fit:contain}
-img+span[aria-hidden]{display:none}.cards span{display:grid;place-items:center;background:#ebf2fc;border-radius:12px;font:bold 25px Georgia;color:#24528d}
+.cards span{display:grid;place-items:center;background:#ebf2fc;border-radius:12px;font:bold 25px Georgia;color:#24528d}
 .back{display:inline-block;margin-top:16px;font-size:14px}
 @media(max-width:620px){.brand{align-items:start;flex-direction:column;gap:14px}.mark{width:66px;font-size:22px}.cards a{width:calc(50% - 6px)}nav a{padding:8px 12px;font-size:14px}}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+nav a{display:flex;align-items:center;gap:10px;line-height:1.3}
+.cards img + span[aria-hidden]{display:none}
+a:focus-visible{outline:3px solid #1686bb;outline-offset:3px}
+nav a:focus-visible{outline-color:white}
+@media(min-width:1150px){nav{grid-template-columns:repeat(3,1fr)}}
 </style>
 <body>
-<header id="top">
+<header>
 <div class="brand">
 <div class="mark">AIA</div>
 <div><h1>Arab International Academy – <em>Doha</em></h1>
 <small>DIGITAL LEARNING HUB</small></div>
 </div>
-<p>Choose a category to find the tools you use at school and at home.</p>
-<nav aria-label="Resource categories">
-<a href="#communication">💬 &nbsp;Communication</a>
-<a href="#english-math">📚 &nbsp;English & Mathematics</a>
-<a href="#arabic">📖 &nbsp;Arabic</a>
-<a href="#creative">🎨 &nbsp;Creativity & Collaboration</a>
-<a href="#ai">✦ &nbsp;AI Tools for Teachers</a>
+<p>Choose a category to explore teaching and learning tools.</p>
+<nav id="top" aria-label="Resource categories">
+  <a href="#assessment"><span aria-hidden="true">📝</span>Assessment and Feedback</a>
+  <a href="#communication"><span aria-hidden="true">💬</span>Collaboration and Communication</a>
+  <a href="#creative"><span aria-hidden="true">🎨</span>Content Creation and Design Tools</a>
+  <a href="#personalization"><span aria-hidden="true">🎯</span>Differentiation and Personalization Tools</a>
+  <a href="#games"><span aria-hidden="true">🎮</span>Game-Based and Interactive Learning</a>
+  <a href="#journal"><span aria-hidden="true">📔</span>Learning Journal for Students</a>
+  <a href="#lms"><span aria-hidden="true">🏫</span>Learning Management Systems</a>
+  <a href="#planning"><span aria-hidden="true">📋</span>Lesson Planning</a>
+  <a href="#literacy"><span aria-hidden="true">📚</span>Literacy and Language Learning</a>
+  <a href="#math-steam"><span aria-hidden="true">📐</span>Mathematics and STEAM Tools</a>
+  <a href="#productivity"><span aria-hidden="true">📅</span>Productivity and Organization</a>
+  <a href="#multimedia"><span aria-hidden="true">🎬</span>Video and Multimedia Learning Tools</a>
+  <a href="#meetings"><span aria-hidden="true">🎥</span>Virtual and Meeting Applications</a>
+  <a href="#ai"><span aria-hidden="true">✨</span>AI Tools</a>
 </nav>
 </header>
 <main>
-<section id="communication">
-<h2>Communication</h2>
-<div class="cards">
-<a href="https://www.edunation.io/" target="_blank" rel="noopener">
-<span aria-hidden="true">E</span>EduNation</a>
-<a href="https://teams.microsoft.com/" target="_blank" rel="noopener">
-<span aria-hidden="true">MT</span>Microsoft Teams</a>
-</div>
-<a class="back" href="#top">↑ Back to categories</a>
-</section>
-<section id="english-math">
-<h2>English & Mathematics</h2>
-<div class="cards">
-<a href="https://www.ixl.com/" target="_blank" rel="noopener">
+<section id="assessment">
+  <h2>Assessment and Feedback</h2>
+  <div class="cards">
+    <a href="https://www.ixl.com/" target="_blank" rel="noopener">
 <img src="GitHub.png" alt="" onerror="this.remove();"><span aria-hidden="true">IL</span>IXL Learning</a>
-<a href="https://www.kidsa-z.com/" target="_blank" rel="noopener">
-<img src="RAZ.png" alt="" onerror="this.remove();"><span aria-hidden="true">RK</span>RAZ Kids</a>
-</div>
-<a class="back" href="#top">↑ Back to categories</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
 </section>
-<section id="arabic">
-<h2>Arabic</h2>
-<div class="cards">
-<a href="https://www.ireadarabic.com/" target="_blank" rel="noopener">
-<span aria-hidden="true">IR</span>I Read Arabic</a>
-</div>
-<a class="back" href="#top">↑ Back to categories</a>
-</section>
-<section id="creative">
-<h2>Creativity & Collaboration</h2>
-<div class="cards">
-<a href="https://www.canva.com/" target="_blank" rel="noopener">
-<span aria-hidden="true">C</span>Canva</a>
-<a href="https://padlet.com/" target="_blank" rel="noopener">
+
+<section id="communication">
+  <h2>Collaboration and Communication</h2>
+  <div class="cards">
+    <a href="https://padlet.com/" target="_blank" rel="noopener">
 <span aria-hidden="true">P</span>Padlet</a>
-<a href="https://education.minecraft.net/" target="_blank" rel="noopener">
-<span aria-hidden="true">ME</span>Minecraft Education</a>
-</div>
-<a class="back" href="#top">↑ Back to categories</a>
+    <a href="https://teams.microsoft.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">MT</span>Microsoft Teams</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
 </section>
+
+<section id="creative">
+  <h2>Content Creation and Design Tools</h2>
+  <div class="cards">
+    <a href="https://www.canva.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">C</span>Canva</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="personalization">
+  <h2>Differentiation and Personalization Tools</h2>
+  <div class="cards">
+    <a href="https://www.ixl.com/" target="_blank" rel="noopener">
+<img src="GitHub.png" alt="" onerror="this.remove();"><span aria-hidden="true">IL</span>IXL Learning</a>
+    <a href="https://www.kidsa-z.com/" target="_blank" rel="noopener">
+<img src="RAZ.png" alt="" onerror="this.remove();"><span aria-hidden="true">RK</span>RAZ Kids</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="games">
+  <h2>Game-Based and Interactive Learning</h2>
+  <div class="cards">
+    <a href="https://education.minecraft.net/" target="_blank" rel="noopener">
+<span aria-hidden="true">ME</span>Minecraft Education</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="journal">
+  <h2>Learning Journal for Students</h2>
+  <div class="cards">
+    <a href="https://padlet.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">P</span>Padlet</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="lms">
+  <h2>Learning Management Systems</h2>
+  <div class="cards">
+    <a href="https://www.edunation.io/" target="_blank" rel="noopener">
+<span aria-hidden="true">E</span>EduNation</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="planning">
+  <h2>Lesson Planning</h2>
+  <div class="cards">
+    <a href="https://www.canva.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">C</span>Canva</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="literacy">
+  <h2>Literacy and Language Learning</h2>
+  <div class="cards">
+    <a href="https://www.kidsa-z.com/" target="_blank" rel="noopener">
+<img src="RAZ.png" alt="" onerror="this.remove();"><span aria-hidden="true">RK</span>RAZ Kids</a>
+    <a href="https://www.ireadarabic.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">IR</span>I Read Arabic</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="math-steam">
+  <h2>Mathematics and STEAM Tools</h2>
+  <div class="cards">
+    <a href="https://www.ixl.com/" target="_blank" rel="noopener">
+<img src="GitHub.png" alt="" onerror="this.remove();"><span aria-hidden="true">IL</span>IXL Learning</a>
+    <a href="https://education.minecraft.net/" target="_blank" rel="noopener">
+<span aria-hidden="true">ME</span>Minecraft Education</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="productivity">
+  <h2>Productivity and Organization</h2>
+  <div class="cards">
+    <a href="https://calendar.google.com/" target="_blank" rel="noopener"><span aria-hidden="true">GC</span>Google Calendar</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="multimedia">
+  <h2>Video and Multimedia Learning Tools</h2>
+  <div class="cards">
+    <a href="https://www.canva.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">C</span>Canva</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
+<section id="meetings">
+  <h2>Virtual and Meeting Applications</h2>
+  <div class="cards">
+    <a href="https://teams.microsoft.com/" target="_blank" rel="noopener">
+<span aria-hidden="true">MT</span>Microsoft Teams</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
+</section>
+
 <section id="ai">
-<h2>AI Tools for Teachers</h2>
-<div class="cards">
-<a href="https://chatgpt.com/" target="_blank" rel="noopener">
+  <h2>AI Tools</h2>
+  <div class="cards">
+    <a href="https://chatgpt.com/" target="_blank" rel="noopener">
 <span aria-hidden="true">C</span>ChatGPT</a>
-<a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">
+    <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">
 <span aria-hidden="true">MC</span>Microsoft Copilot</a>
-</div>
-<a class="back" href="#top">↑ Back to categories</a>
+  </div>
+  <a class="back" href="#top">↑ Back to categories</a>
 </section>
 </main>
-</body></html>
+</body>
+</html>
