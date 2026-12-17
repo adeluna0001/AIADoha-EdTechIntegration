@@ -12,9 +12,13 @@ A centralized collection of links to teaching and learning platforms, digital to
 
 <h2>English and Mathematics</h2>
 
-<a href="https://www.ixl.com/" target="_blank">
-    IXL Learning
+<td align="center" width="180">
+<a href="https://www.ixl.com/">
+<img src="GitHub.png" width="120" alt="IXL">
+<br>
+<b>IXL Learning</b>
 </a>
+</td>
 
 <a href="https://www.kidsa-z.com/" target="_blank">
     RAZ Kids
