@@ -38,24 +38,29 @@ nav a:focus-visible{outline-color:white}
 <header>
 <div class="brand">
 .mark {
-    width: 140px;
-    height: 140px;
+    width: 130px;
+    height: 130px;
+    background: white;
     border-radius: 50%;
-    overflow: hidden;
-    background-color: white;
-    border: 3px solid #edbc19;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 5px;
-    box-shadow: none;
+    overflow: hidden;
+    padding: 10px;
+    box-shadow: 0 0 0 3px #edbc19;
 }
 
 .mark img {
     width: 100%;
     height: 100%;
-    border-radius: 50%;
     object-fit: contain;
+}
+
+@media (max-width: 620px) {
+    .mark {
+        width: 90px;
+        height: 90px;
+    }
 }
 
 }<div class="mark">
