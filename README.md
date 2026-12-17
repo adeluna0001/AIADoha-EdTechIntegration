@@ -57,6 +57,7 @@ nav a:focus-visible{outline-color:white}
     border-radius: 50%;
     object-fit: contain;
 }
+
 }<div class="mark">
     <img src="Cropped AIA DOha Logo.png"
          alt="Arab International Academy Logo">
