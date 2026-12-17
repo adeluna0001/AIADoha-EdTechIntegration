@@ -60,7 +60,6 @@ nav a:focus-visible{outline-color:white}
     .mark {
         width: 90px;
         height: 90px;
-    }
 }
 }<div class="mark">
     <img src="Cropped AIA DOha Logo.png"
