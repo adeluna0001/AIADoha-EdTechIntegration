@@ -8,7 +8,23 @@
 body{margin:auto;max-width:1420px;background:#f2f6fb;color:#18375b;font:16px/1.5 system-ui}
 header{background:radial-gradient(circle at 92% 10%,#ffffff10 0 22%,transparent 22.1%),radial-gradient(circle at 10% 108%,#ffffff09 0 18%,transparent 18.1%),linear-gradient(120deg,#183458,#264e82);color:white;border-block:6px solid #edbc19;padding:clamp(22px,5vw,68px)}
 .brand{display:flex;align-items:center;gap:24px}
-.mark{display:grid;place-items:center;background:white;color:#204471;border-radius:50%;width:100px;aspect-ratio:1;flex:none;font:bold 32px Georgia;box-shadow:inset 0 0 0 6px white,inset 0 0 0 8px #edbc19}
+.mark {
+  width: 130px;
+  height: 130px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  background: white;
+  padding: 10px;
+  box-shadow: 0 0 0 3px #edbc19;
+}
+.mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
 h1{font:bold clamp(28px,4vw,52px)/1.1 Georgia;margin:0 0 10px}
 em{font-style:normal;color:#ffcf34}
 small{letter-spacing:.15em;font-weight:700;color:#cfdeef}
@@ -26,7 +42,7 @@ h2{margin:0 0 16px;font-size:1.35rem}
 .cards span,.cards img{height:58px;width:100px;object-fit:contain}
 .cards span{display:grid;place-items:center;background:#ebf2fc;border-radius:12px;font:bold 25px Georgia;color:#24528d}
 .back{display:inline-block;margin-top:16px;font-size:14px}
-@media(max-width:620px){.brand{align-items:start;flex-direction:column;gap:14px}.mark{width:66px;font-size:22px}.cards a{width:calc(50% - 6px)}nav a{padding:8px 12px;font-size:14px}}
+@media(max-width:620px){.brand{align-items:start;flex-direction:column;gap:14px}.mark{width:90px;height:90px}.cards a{width:calc(50% - 6px)}nav a{padding:8px 12px;font-size:14px}}
 nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 nav a{display:flex;align-items:center;gap:10px;line-height:1.3}
 .cards img + span[aria-hidden]{display:none}
@@ -37,34 +53,8 @@ nav a:focus-visible{outline-color:white}
 <body>
 <header>
 <div class="brand">
-    .mark {
-    width: 130px;
-    height: 130px;
-    background: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    padding: 10px;
-    box-shadow: 0 0 0 3px #edbc19;
-}
-
-.mark img {
-   width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: contain;
-}
-
-@media (max-width: 620px) {
-    .mark {
-        width: 90px;
-        height: 90px;
-}
-}<div class="mark">
-    <img src="Cropped AIA DOha Logo.png"
-         alt="Arab International Academy Logo">
+<div class="mark">
+  <img src="Cropped AIA DOha Logo.png" alt="Arab International Academy Logo">
 </div>
 <div><h1>Arab International Academy – <em>Doha</em></h1>
 <small>DIGITAL LEARNING HUB</small></div>
