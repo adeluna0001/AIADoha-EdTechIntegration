@@ -20,9 +20,13 @@ A centralized collection of links to teaching and learning platforms, digital to
 </a>
 </td>
 
-<a href="https://www.kidsa-z.com/" target="_blank">
-    RAZ Kids
+<td align="center" width="180">
+<a href="https://www.kidsa-z.com/">
+<img src="RAZ.png" width="120" alt="RAZ Kids">
+<br>
+<b>IXL Learning</b>
 </a>
+</td>
 
 <h2>Arabic Learning Platforms</h2>
 
