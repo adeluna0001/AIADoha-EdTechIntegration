@@ -24,7 +24,7 @@ A centralized collection of links to teaching and learning platforms, digital to
 <a href="https://www.kidsa-z.com/">
 <img src="RAZ.png" width="120" alt="RAZ Kids">
 <br>
-<b>IXL Learning</b>
+<b>RAZ Kids</b>
 </a>
 </td>
 
