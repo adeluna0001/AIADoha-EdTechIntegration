@@ -37,7 +37,31 @@ nav a:focus-visible{outline-color:white}
 <body>
 <header>
 <div class="brand">
-<div class="mark">
+.mark {
+    width: 130px;
+    height: 130px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 10px;
+    box-shadow: 0 0 0 3px #edbc19;
+}
+
+.mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 620px) {
+    .mark {
+        width: 90px;
+        height: 90px;
+    }
+}<div class="mark">
     <img src="Cropped AIA DOha Logo.png"
          alt="Arab International Academy Logo">
 </div>
