@@ -12,7 +12,9 @@ A centralized collection of links to teaching and learning platforms, digital to
     Microsoft Teams
 </a>
 
-<h2>English and Mathematics</h2>
+<a href="#english-math">
+    📚 English & Mathematics
+</a>
 
 <table>
 <tr>
