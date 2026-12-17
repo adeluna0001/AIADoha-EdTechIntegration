@@ -1,2 +1,41 @@
 # AIADoha-EdTechIntegration
 A centralized collection of links to teaching and learning platforms, digital tools, and educational resources for students, teachers, and parents at Arab International Academy (AIA) Doha.
+<h2>Learning Management and Communication</h2>
+
+<a href="https://www.edunation.io/" target="_blank">
+    EduNation
+</a>
+
+<a href="https://teams.microsoft.com/" target="_blank">
+    Microsoft Teams
+</a>
+
+<h2>English and Mathematics</h2>
+
+<a href="https://www.ixl.com/" target="_blank">
+    IXL Learning
+</a>
+
+<a href="https://www.kidsa-z.com/" target="_blank">
+    RAZ Kids
+</a>
+
+<h2>Arabic Learning Platforms</h2>
+
+<a href="https://www.ireadarabic.com/" target="_blank">
+    I Read Arabic
+</a>
+
+<h2>Creativity and Collaboration</h2>
+
+<a href="https://www.canva.com/" target="_blank">
+    Canva
+</a>
+
+<a href="https://padlet.com/" target="_blank">
+    Padlet
+</a>
+
+<a href="https://education.minecraft.net/" target="_blank">
+    Minecraft Education
+</a>
