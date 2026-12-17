@@ -1,5 +1,20 @@
 # AIADoha-EdTechIntegration
 A centralized collection of links to teaching and learning platforms, digital tools, and educational resources for students, teachers, and parents at Arab International Academy (AIA) Doha.
+
+<h1 align="center">
+  AIA Doha Digital Learning Hub
+</h1>
+
+<h3 align="center">
+  Explore • Connect • Learn • Create
+</h3>
+
+<p align="center">
+  Empowering students, teachers, and parents
+  through digital technology.
+</p>
+
+<hr>
 <h2>Learning Management and Communication</h2>
 
 <a href="https://www.edunation.io/" target="_blank">
